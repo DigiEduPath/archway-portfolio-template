@@ -1,0 +1,49 @@
+# ------------------------------------------------------------------
+# Settings for your portfolio page (Archway design)
+#
+# Your words go in index.md, not here.
+# Use this file only to change the language, the colours, or whether
+# search engines may list your page.
+# After you save a change, wait 1-2 minutes, then reload your page.
+# ------------------------------------------------------------------
+
+# LANGUAGE
+# en = English (left to right).
+# ar = Arabic. The page turns right to left, and the buttons and notes
+#      change to Arabic. Write your text in index.md in Arabic as well.
+# (For English AND Arabic, keep en here and add a file named ar.md.)
+lang: en
+
+# COLOURS
+# Keep the quotation marks and the # sign, like this: "#5d2e46"
+# main_colour:   your name, headings and buttons. Choose a DARK colour,
+#                because the text on the buttons is white.
+# accent_colour: thin lines, dots and the outline of the arch.
+# soft_colour:   a very light colour for boxes and the arch.
+main_colour: "#5d2e46"
+accent_colour: "#b87d6d"
+soft_colour: "#f6e9e3"
+
+# SEARCH ENGINES
+# false = search engines such as Google are asked NOT to list your page.
+#         This does not make the page private: anyone who has your link
+#         can still open it.
+# true  = search engines may list your page, so people who search
+#         for your name can find it. Choose true only when you are ready.
+show_in_search: false
+
+# ------------------------------------------------------------------
+# Please do not change the lines below. They make the design work.
+# ------------------------------------------------------------------
+markdown: kramdown
+kramdown:
+  input: GFM
+  hard_wrap: false
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: default
+exclude:
+  - README.md
+  - LICENSE.md
